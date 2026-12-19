@@ -146,3 +146,14 @@ Author
 B. Poojitha
 
 CareerTrack – MERN Stack Project
+
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Applications
+![Applications](screenshots/applications.png)
