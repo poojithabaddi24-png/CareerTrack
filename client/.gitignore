@@ -1,0 +1,7 @@
+# CareerTrack environment files
+server/.env
+.env
+
+# Build files
+client/dist/
+server/dist/
